@@ -31,6 +31,8 @@ Four principles in one file that directly address these issues:
 
 ## The Four Principles in Detail
 
+See [EXAMPLES.md](./EXAMPLES.md) for real-world code examples of each principle in action.
+
 ### 1. Think Before Coding
 
 **Don't assume. Don't hide confusion. Surface tradeoffs.**
